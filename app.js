@@ -2,7 +2,7 @@ const SITE_CONFIG = Object.freeze({
   brandName: 'TropicLab Games',
   location: 'Cartagena de Indias, Colombia',
   productionUrl: '',
-  contactEmail: '',
+  contactEmail: 'contacto@tropiclabgames.com',
   socialLinks: {
     instagram: '',
     youtube: '',
@@ -160,11 +160,9 @@ if (projectDialog) {
 
 const contactForm = document.querySelector('#contact-form');
 if (contactForm) {
-  const contactUnavailable = document.querySelector('#contact-unavailable');
   const formNote = document.querySelector('#form-note');
   const formSubmit = contactForm.querySelector('[type="submit"]');
   if (SITE_CONFIG.contactEmail) {
-    contactUnavailable.hidden = true;
     formSubmit.disabled = false;
     formNote.textContent = 'Al continuar, se abrirá tu aplicación de correo con el mensaje preparado para que lo revises y lo envíes.';
   }
