@@ -20,7 +20,9 @@ El formulario solo se habilita cuando `contactEmail` tiene una dirección verifi
 
 ## Ilustraciones
 
-Los originales proporcionados se conservan en `assets/images/`. Las imágenes de Hurry Match son arte conceptual, no capturas reales. Al disponer de capturas auténticas, reemplaza `hurry-match-ilustracion.png`, `hurry-match-tablero.png`, `hurry-match-combo.png` y `hurry-match-mapa.png`, actualiza los textos alternativos y conserva las proporciones con atributos `width` y `height`. El arte del metroidvania es conceptual y su pixel art debe mantenerse fiel, sin suavizado ni ampliación borrosa.
+Los originales proporcionados se conservan en `assets/images/`. Hurry Match Arena tiene una página propia en `juegos/hurry-match-arena/`, con portada promocional basada en las gemas actuales, una captura del menú y dos capturas reales de gameplay. Sus recursos están en `assets/images/hma/`. Las ilustraciones conceptuales antiguas de Hurry Match se conservan como archivo, pero ya no se muestran. La práctica interactiva y los seis poderes usan el atlas original del juego, con sus coordenadas de importación de Unity. El arte del metroidvania es conceptual y su pixel art debe mantenerse fiel, sin suavizado ni ampliación borrosa.
+
+La procedencia de los recursos, las capturas incorporadas y la revisión previa al despliegue están en `HMA_ACTUALIZACION.md`. La actualización fue revisada y aprobada por el propietario para publicación.
 
 ## Política de privacidad
 
@@ -30,6 +32,10 @@ Los originales proporcionados se conservan en `assets/images/`. Las imágenes de
 
 - Confirmar dominio y configurar canonical y `og:url`.
 - Confirmar correo de contacto y enlaces oficiales de redes/tiendas.
-- Sustituir las ilustraciones conceptuales de Hurry Match por capturas reales cuando existan.
+- Revisar las capturas incorporadas de Hurry Match y aprobar la nueva página.
 - Revisar y aprobar la política de privacidad del sitio; preparar políticas independientes para cada juego según sus integraciones.
 - Validar el contenido legal y los datos de alojamiento/proveedores.
+
+## Despliegue
+
+El proyecto Cloudflare Pages `tropiclab-games-website` está conectado a este repositorio. La publicación se realiza mediante commit y push a `master`, después de revisión y aprobación. Comprobar que el check Cloudflare Pages del commit termine correctamente y verificar el sitio publicado. Ver `HMA_ACTUALIZACION.md` para el procedimiento y las validaciones.

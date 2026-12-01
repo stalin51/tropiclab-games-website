@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#071522">
+  <meta name="description" content="¿Puedes superar los 18.000 puntos? En Hurry Match Arena el tablero acelera, la música se vuelve frenética y cada match cuenta. Conoce el reto.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="es_CO">
+  <meta property="og:site_name" content="TropicLab Games">
+  <meta property="og:title" content="Hurry Match Arena | TropicLab Games">
+  <meta property="og:description" content="Tres toques suenan fáciles. Llega a 18.000. Descubre el puzle arcade donde el tablero y la música ponen a prueba tus reflejos.">
+  <title>Hurry Match Arena | TropicLab Games</title>
+  <link rel="stylesheet" href="../../styles.css">
+  <link rel="stylesheet" href="../../hma.css">
+  <link rel="stylesheet" href="../../hma-sprites.css">
+  <script src="../../app.js" defer></script>
+  <script src="../../hma.js" defer></script>
+  <link rel="stylesheet" href="../../brand.css">
+  <link rel="icon" type="image/jpeg" href="../../assets/images/tropiclab-games-logo.jpg">
+</head>
+<body class="hma-page" data-page-path="juegos/hurry-match-arena/">
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="wordmark brand-logo" href="../../" aria-label="TropicLab Games, inicio">
+        <img src="../../assets/images/tropiclab-games-logo.jpg" alt="TropicLab Games" width="500" height="500">
+      </a>
+      <button class="menu-toggle" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="site-nav"><span aria-hidden="true">☰</span></button>
+      <nav class="site-nav" id="site-nav" aria-label="Navegación principal">
+        <a class="nav-link" href="../../">Inicio</a>
+        <a class="nav-link" href="#como-jugar">Cómo jugar</a>
+        <a class="nav-link" href="#poderes">Poderes</a>
+        <a class="nav-link" href="#galeria">Galería</a>
+        <a class="button button-small button-gold" href="../../#contacto">Contacto</a>
+      </nav>
+    </div>
+  </header>
+  <main id="contenido">
+    <section class="hma-hero">
+      <div class="container hma-hero-grid">
+        <div class="hma-hero-copy">
+          <a class="hma-back" href="../../#juegos">Juegos de TropicLab</a>
+          <p class="eyebrow">Puzle arcade · Móvil · En desarrollo</p>
+          <h1>Hurry Match<br><em>Arena</em></h1>
+          <p class="hma-tagline">Tres toques suenan fáciles.<br><span>Llega a 18.000.</span></p>
+          <p class="hma-lead">El tablero acelera. La música se vuelve más frenética. Y ese espacio que ibas a limpiar ya casi llega arriba. Encadena cascadas, usa tus poderes y demuéstrale a la arena de qué estás hecho.</p>
+          <div class="button-row"><a class="button button-gold" href="#reto-18000">Acepta el reto</a><a class="button button-outline" href="#como-jugar">Así se juega</a></div>
+          <p class="hma-release-note">En desarrollo para Android. Próximamente más información sobre su disponibilidad.</p>
+        </div>
+        <figure class="hma-keyart">
+          <img src="../../assets/images/hma/portada-promocional.png" alt="Las seis gemas de Hurry Match Arena en una composición promocional con luz de estilo arcade" width="1536" height="1024" fetchpriority="high">
+          <figcaption>Arte promocional basado en las gemas actuales del juego.</figcaption>
+        </figure>
+      </div>
+    </section>
+    <div class="hma-ribbon"><div class="container"><span>Tres gemas del mismo color</span><span>Cascadas que multiplican puntos</span><span>Seis poderes para ganar espacio</span></div></div>
+
+    <section class="hma-section" id="como-jugar" aria-labelledby="how-title">
+      <div class="container hma-how-grid">
+        <div>
+          <p class="eyebrow">Entra en la arena</p>
+          <h2 id="how-title">Encuentra el color.<br><em>Gana espacio.</em></h2>
+          <p class="hma-lead">Toca tres gemas del mismo color en cualquier parte del tablero. Pueden estar separadas: la tercera completa el match y elimina las tres.</p>
+          <ol class="hma-steps">
+            <li><strong>Elige un color</strong><p>El primer toque inicia la selección. Si tocas otro color, comienzas una nueva.</p></li>
+            <li><strong>Completa tres toques</strong><p>Busca otras dos gemas del mismo color. No necesitas arrastrar ni intercambiar piezas.</p></li>
+            <li><strong>Deja que caigan</strong><p>Las gemas caen al abrir espacio. Si forman grupos conectados de tres o más, se activan cascadas que multiplican tus puntos.</p></li>
+          </ol>
+        </div>
+        <div class="hma-demo-panel">
+          <p class="eyebrow">Pruébalo aquí</p>
+          <h3>¿Ves las tres azules?</h3>
+          <p>Tócalas en cualquier orden, aunque estén separadas.</p>
+          <div class="hma-demo-board" id="hma-demo-board" role="group" aria-label="Ejemplo interactivo de selección de gemas">
+            <noscript>Activa JavaScript para probar el ejemplo. Toca tres gemas del mismo color para completar un match.</noscript>
+          </div>
+          <p class="hma-demo-status" id="hma-demo-status" role="status" aria-live="polite">Selecciona tres gemas azules: 0 de 3.</p>
+          <button class="hma-reset" id="hma-demo-reset" type="button" hidden>Probar otra vez</button>
+          <p class="hma-demo-note">Ejemplo de la selección con recursos del juego. El tablero se mantiene quieto para practicar.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="hma-pressure hma-section" id="reto-18000" aria-labelledby="pressure-title">
+      <div class="container hma-pressure-grid">
+        <div class="hma-pressure-visual" aria-hidden="true"><span class="hma-limit">ZONA DE PELIGRO</span><div class="hma-pressure-lines"></div><div class="hma-pressure-gems"><span class="hma-gem hma-gem--red"></span><span class="hma-gem hma-gem--blue"></span><span class="hma-gem hma-gem--green"></span><span class="hma-gem hma-gem--yellow"></span><span class="hma-gem hma-gem--purple"></span><span class="hma-gem hma-gem--orange"></span></div><span class="hma-rise-label">El tablero sigue subiendo</span></div>
+        <div><p class="eyebrow">El desafío de la arena</p><h2 id="pressure-title">18.000 puntos.<br><em>¿Te atreves a pasarlos?</em></h2><p class="hma-lead">Llegar ya es difícil. Ir más lejos exige mantener la cabeza fría cuando el tablero gana velocidad y la música se pone cada vez más frenética.</p><p>Ves las tres gemas. Sabes qué poder necesitas. Pero la arena no espera a que te decidas. Si una gema alcanza la fila superior, se acabó la partida.</p><p class="hma-dare">¿Los 18.000 son tu límite o apenas el comienzo?</p><a class="button button-gold" href="#como-jugar">Empieza con tres toques</a></div>
+      </div>
+    </section>
+
+    <section class="hma-section" id="poderes" aria-labelledby="powers-title">
+      <div class="container">
+        <div class="hma-section-heading"><p class="eyebrow">Un color, una oportunidad</p><h2 id="powers-title">Seis poderes.<br><em>Tu próxima jugada.</em></h2><p>Cada match carga el potenciador de su color. Cuando esté listo, toca su icono y recupera el control del tablero.</p></div>
+        <div class="hma-powers">
+          <article class="hma-power" style="--power-color:#ff6178"><span class="hma-gem hma-gem--red" aria-hidden="true"></span><p class="hma-color">Rojo</p><h3>Explosión</h3><p>Destruye gemas en un área y abre espacio de golpe.</p></article>
+          <article class="hma-power" style="--power-color:#60baff"><span class="hma-gem hma-gem--blue" aria-hidden="true"></span><p class="hma-color">Azul</p><h3>Tiempo lento</h3><p>Reduce temporalmente la subida para darte margen de reacción.</p></article>
+          <article class="hma-power" style="--power-color:#64e8a1"><span class="hma-gem hma-gem--green" aria-hidden="true"></span><p class="hma-color">Verde</p><h3>Empuje</h3><p>Hace bajar el tablero y libera espacio en la parte superior.</p></article>
+          <article class="hma-power" style="--power-color:#ffe46a"><span class="hma-gem hma-gem--yellow" aria-hidden="true"></span><p class="hma-color">Amarillo</p><h3>Limpiar columna</h3><p>Elimina la columna más peligrosa para aliviar la presión.</p></article>
+          <article class="hma-power" style="--power-color:#dba0ff"><span class="hma-gem hma-gem--purple" aria-hidden="true"></span><p class="hma-color">Morado</p><h3>Conversión</h3><p>Cambia el color de gemas para crear nuevas oportunidades.</p></article>
+          <article class="hma-power" style="--power-color:#ffb36a"><span class="hma-gem hma-gem--orange" aria-hidden="true"></span><p class="hma-color">Naranja</p><h3>Modo Meteoro</h3><p>Durante un tiempo, tus toques destruyen gemas directamente.</p></article>
+        </div>
+        <p class="hma-footnote">Los efectos y su duración evolucionan con las mejoras del laboratorio y el balance del juego.</p>
+      </div>
+    </section>
+
+    <section class="hma-progression hma-section" aria-labelledby="progress-title"><div class="container hma-progress-grid">
+      <div><p class="eyebrow">Más allá del match</p><h2 id="progress-title">Vuelve con<br><em>una nueva estrategia.</em></h2></div>
+      <div class="hma-progress-list"><article><h3>Mejora tus poderes</h3><p>Desarrolla tus potenciadores en el laboratorio y explora sus mejoras, maestrías y ascensión.</p></article><article><h3>Haz tuya la arena</h3><p>Personaliza la apariencia de tus gemas con skins y avanza con misiones y recompensas.</p></article><article><h3>Supera tu partida anterior</h3><p>Busca nuevas marcas de puntuación, supervivencia y cascadas. Tu próxima partida puede ser la que rompa esa marca que parecía imposible.</p></article></div>
+    </div></section>
+
+    <section class="hma-section" id="galeria" aria-labelledby="gallery-title"><div class="container">
+      <div class="hma-section-heading"><p class="eyebrow">Dentro del juego</p><h2 id="gallery-title">Una mirada<br><em>a la arena.</em></h2><p>Explora el menú y las capturas reales de una partida, con las gemas actuales y los poderes en acción.</p></div>
+      <div class="hma-gallery">
+        <figure><a class="hma-capture-link" href="../../assets/images/hma/menu-actual.png" target="_blank" rel="noopener" aria-label="Abrir captura completa del menú actual"><img src="../../assets/images/hma/menu-actual.png" alt="Captura del menú de Hurry Match Arena con Jugar, Competitivo, Tienda, Misiones y recompensas, Laboratorio y Clasificaciones" width="1080" height="2160" loading="lazy"></a><figcaption><strong>Tu entrada a la arena</strong><span>Captura del menú en Unity Editor.</span></figcaption></figure>
+        <figure><a class="hma-capture-link" href="../../assets/images/hma/partida-en-curso.jpeg" target="_blank" rel="noopener" aria-label="Abrir captura completa de la partida en curso"><img src="../../assets/images/hma/partida-en-curso.jpeg" alt="Partida de Hurry Match Arena con gemas de seis colores, puntuación, tiempo, indicador Hype y seis potenciadores al pie del tablero" width="720" height="1600" loading="lazy"></a><figcaption><strong>Arena Survival</strong><span>Partida en curso con las gemas actuales y la interfaz completa.</span></figcaption></figure>
+        <figure><a class="hma-capture-link" href="../../assets/images/hma/poder-activo.jpeg" target="_blank" rel="noopener" aria-label="Abrir captura completa del poder activo"><img src="../../assets/images/hma/poder-activo.jpeg" alt="Hurry Match Arena con el poder azul activo, efectos de hielo sobre las gemas y el temporizador del potenciador visible" width="720" height="1600" loading="lazy"></a><figcaption><strong>Poder en acción</strong><span>El potenciador azul activo despliega sus efectos sobre la arena.</span></figcaption></figure>
+      </div>
+    </div></section>
+
+    <section class="hma-final"><div class="container"><p class="eyebrow">El reto queda puesto</p><h2>La arena acelera.<br><em>¿Tú aguantas?</em></h2><p>Primero llega a 18.000. Después, enséñanos hasta dónde pudiste llegar.</p><p class="hma-release-note">Hurry Match Arena sigue en desarrollo para Android. Próximamente compartiremos cómo entrar a la arena.</p><div class="button-row"><a class="button button-gold" href="#como-jugar">Prepárate para el reto</a><a class="button button-outline" href="../../#contacto">Habla con el estudio</a></div></div></section>
+  </main>
+  <footer class="site-footer"><div class="container hma-footer"><a class="wordmark brand-logo footer-wordmark" href="../../" aria-label="TropicLab Games, volver al inicio"><img src="../../assets/images/tropiclab-games-logo.jpg" alt="TropicLab Games" width="500" height="500" loading="lazy"></a><p>© <span id="copyright-year"></span> <span data-brand>TropicLab Games</span> · Cartagena de Indias, Colombia.</p><a href="../../privacy/hurry-match-arena/">Privacidad de Hurry Match Arena</a><a href="../../">Volver al estudio</a></div></footer>
+</body>
+</html>

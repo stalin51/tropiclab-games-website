@@ -17,17 +17,6 @@ const SITE_CONFIG = Object.freeze({
 });
 
 const PROJECTS = {
-  'hurry-match': {
-    title: 'Hurry Match Arena',
-    eyebrow: 'Arte conceptual · En desarrollo',
-    description: 'Un juego de puzles con espíritu arcade: combina gemas, encadena combos y disfruta de una experiencia llena de energía. Estas imágenes son ilustraciones conceptuales, no capturas del juego.',
-    images: [
-      { src: 'assets/images/hurry-match-ilustracion.png', alt: 'Ilustración conceptual de gemas de colores para Hurry Match Arena', caption: 'Ilustración conceptual principal' },
-      { src: 'assets/images/hurry-match-tablero.png', alt: 'Ilustración conceptual de un tablero de gemas', caption: 'Arte conceptual · tablero de gemas' },
-      { src: 'assets/images/hurry-match-combo.png', alt: 'Ilustración conceptual de un combo de gemas', caption: 'Arte conceptual · combo de gemas' },
-      { src: 'assets/images/hurry-match-mapa.png', alt: 'Ilustración conceptual de un mapa colorido', caption: 'Arte conceptual · mapa' },
-    ],
-  },
   metroidvania: {
     title: 'Metroidvania en Cartagena',
     eyebrow: 'Arte conceptual · Proyecto próximo',
@@ -51,7 +40,7 @@ const copyrightYear = document.querySelector('#copyright-year');
 if (copyrightYear) copyrightYear.textContent = new Date().getFullYear();
 if (SITE_CONFIG.productionUrl.trim()) {
   const baseUrl = SITE_CONFIG.productionUrl.endsWith('/') ? SITE_CONFIG.productionUrl : `${SITE_CONFIG.productionUrl}/`;
-  const pagePath = document.body.classList.contains('privacy-page') ? 'privacidad.html' : '';
+  const pagePath = document.body.dataset.pagePath || (document.body.classList.contains('privacy-page') ? 'privacidad.html' : '');
   const canonicalUrl = new URL(pagePath, baseUrl).href;
   const canonicalLink = document.createElement('link');
   canonicalLink.rel = 'canonical';
