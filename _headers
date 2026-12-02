@@ -1,0 +1,12 @@
+# ES modules need a JavaScript MIME type. This buildless Pages project publishes its root.
+/ayuda/help.mjs
+  Content-Type: text/javascript; charset=utf-8
+  X-Content-Type-Options: nosniff
+
+/ayuda/content.mjs
+  Content-Type: text/javascript; charset=utf-8
+  X-Content-Type-Options: nosniff
+
+/ayuda/render.mjs
+  Content-Type: text/javascript; charset=utf-8
+  X-Content-Type-Options: nosniff

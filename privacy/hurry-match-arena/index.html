@@ -41,6 +41,7 @@
         <a class="nav-link" href="../../index.html#juegos">Juegos</a>
         <a class="nav-link" href="../../index.html#servicios">Servicios</a>
         <a class="nav-link" href="../../index.html#contacto">Contacto</a>
+        <a class="nav-link" href="/ayuda/hurry-match-arena/?lang=es">Ayuda y soporte</a>
       </nav>
     </div>
   </header>
@@ -397,6 +398,7 @@
         <a href="../../index.html#juegos">Juegos</a>
         <a href="../../index.html#servicios">Servicios</a>
         <a href="../../index.html#contacto">Contacto</a>
+        <a href="/ayuda/hurry-match-arena/?lang=es">Centro de ayuda</a>
       </nav>
       <a class="privacy-link" href="./" aria-current="page">Política de privacidad <svg aria-hidden="true"><use href="#icon-arrow"/></svg></a>
     </div>
@@ -447,6 +449,7 @@
     langButtons.forEach((button) => {
       button.addEventListener('click', () => setLanguage(button.dataset.lang));
     });
+    setLanguage(new URLSearchParams(window.location.search).get('lang') === 'en' ? 'en' : 'es');
   </script>
 </body>
 </html>

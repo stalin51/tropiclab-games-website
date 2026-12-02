@@ -7,10 +7,10 @@ Sitio estático en español para el estudio. No necesita instalar dependencias n
 Abre `index.html` en un navegador moderno. Para probarlo por HTTP en Windows, desde esta carpeta ejecuta:
 
 ```powershell
-py -m http.server 8000
+py tools/serve-help.py --port 8000
 ```
 
-Visita `http://localhost:8000`. Detén el servidor con `Ctrl+C`.
+Visita `http://127.0.0.1:8000`. Detén el servidor con `Ctrl+C`. El servidor incluido asigna MIME JavaScript a `.mjs`, necesario para el Centro de ayuda; `http.server` sin este ajuste puede bloquear los módulos en Windows.
 
 ## Configuración antes de publicar
 
@@ -20,7 +20,7 @@ El formulario solo se habilita cuando `contactEmail` tiene una dirección verifi
 
 ## Ilustraciones
 
-Los originales proporcionados se conservan en `assets/images/`. Hurry Match Arena tiene una página propia en `juegos/hurry-match-arena/`, con portada promocional basada en las gemas actuales, una captura del menú y dos capturas reales de gameplay. Sus recursos están en `assets/images/hma/`. Las ilustraciones conceptuales antiguas de Hurry Match se conservan como archivo, pero ya no se muestran. La práctica interactiva y los seis poderes usan el atlas original del juego, con sus coordenadas de importación de Unity. El arte del metroidvania es conceptual y su pixel art debe mantenerse fiel, sin suavizado ni ampliación borrosa.
+Los originales proporcionados se conservan en `assets/images/`. Hurry Match Arena tiene una página propia en `juegos/hurry-match-arena/`, con el gráfico oficial del juego, una captura del menú y dos capturas reales de gameplay. El Centro de ayuda utiliza el icono y el logo transparente oficiales, con variantes responsive. Sus recursos están en `assets/images/hma/`. Las ilustraciones conceptuales antiguas de Hurry Match se conservan como archivo, pero ya no se muestran. La práctica interactiva y los seis poderes usan el atlas original del juego, con sus coordenadas de importación de Unity. El arte del metroidvania es conceptual y su pixel art debe mantenerse fiel, sin suavizado ni ampliación borrosa.
 
 La procedencia de los recursos, las capturas incorporadas y la revisión previa al despliegue están en `HMA_ACTUALIZACION.md`. La actualización fue revisada y aprobada por el propietario para publicación.
 

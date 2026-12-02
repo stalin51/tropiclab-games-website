@@ -1,0 +1,16 @@
+{
+  "status": "pending_owner_capture_and_review",
+  "articleId": "LeaderboardPrivacy",
+  "articlePath": "/ayuda/hurry-match-arena/ranking-privado/",
+  "noInventedGoogleInterfaces": true,
+  "symptomExample": "Accessible illustrative HTML table with fictional names; not an actual PGS response.",
+  "privacyRequirements": ["Use an owner-controlled test account", "Redact account email, real name, avatar/photo, notifications and unrelated game activity", "Do not capture tokens or authentication dialogs", "Do not publish raw originals"],
+  "resources": [
+    {"step": 1, "id": "play-profile", "capture": "Google Play Store home with profile menu entry visible", "highlight": "Circle the profile icon at the top right", "altEs": "Abre el menú desde tu foto de perfil de Google Play.", "altEn": "Open the menu using your Google Play profile picture.", "target": "assets/images/help/play-profile-es.webp", "status": "missing"},
+    {"step": 2, "id": "play-games-settings", "capture": "Settings > General > Play Games profile on the actual supported Android version; if nested across screens provide one image per action", "highlight": "Circle only the next setting to select", "altEs": "Selecciona Perfil de Play Juegos dentro de Ajustes y General.", "altEn": "Select Play Games Profile under Settings and General.", "target": "assets/images/help/play-games-settings-es.webp", "status": "missing"},
+    {"step": 3, "id": "privacy", "capture": "Play Games profile with Privacy & settings entry visible", "highlight": "Circle Privacy & settings", "altEs": "Abre Privacidad y ajustes en Play Juegos.", "altEn": "Open Privacy & settings in Play Games.", "target": "assets/images/help/play-privacy-es.webp", "status": "missing"},
+    {"step": 4, "id": "visibility", "capture": "Profile visibility selection with Public and Private options, personal identifiers removed", "highlight": "Outline both choices; explain that Public is optional, do not imply a mandatory selection", "altEs": "Revisa las opciones Perfil público y Perfil privado; tú eliges.", "altEn": "Review the Public profile and Private profile options; the choice is yours.", "target": "assets/images/help/play-visibility-es.webp", "status": "missing"},
+    {"step": 5, "id": "hma-refresh", "capture": "HMA Online leaderboard with period and leaderboard-type controls; anonymize all gamertags", "highlight": "Outline Online and the period/type filters; do not draw a fictitious ranking position", "altEs": "Regresa a Clasificaciones, selecciona Online y compara el mismo periodo.", "altEn": "Return to Rankings, select Online and compare the same period.", "target": "assets/images/help/hma-refresh-es.webp", "status": "missing"}
+  ],
+  "integration": "After authentic captures are reviewed, add optional per-step image metadata to content.mjs and render figure/link only when the file exists. Require alt text and dimensions. Create EN captures when possible; never relabel Spanish screenshots as English. Optimize WebP below 180 KB per screenshot when legible. Regenerate HTML and validate before publishing."
+}

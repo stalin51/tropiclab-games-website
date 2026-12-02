@@ -54,3 +54,27 @@ Se revisaron en navegador escritorio y viewport móvil de 390 × 844: portada, s
 ## Reto editorial de los 18.000 puntos
 
 Por indicación del propietario, los textos del inicio y la página desafían a alcanzar y superar 18.000 puntos. La dificultad de esa marca y la intensificación de la música proceden de su experiencia con el juego. Se presenta como un reto editorial, sin afirmar porcentajes de jugadores, récord oficial ni un desbloqueo o cambio de velocidad al alcanzar exactamente esa puntuación. Se conserva el estado en desarrollo y los botones llevan al reto y a la explicación, sin simular una descarga disponible.
+
+
+## Recursos oficiales del propietario — integración local del 2 de diciembre de 2026
+
+Esta sección documenta una nueva candidata local; no amplía las autorizaciones de publicación de secciones históricas. No se hizo commit, push ni despliegue para esta integración.
+
+El propietario suministró tres PNG oficiales en Downloads. Se conservan intactos allí y no se regeneraron con IA ni se modificaron creativamente. El proceso de optimización produjo versiones WebP; las versiones completas conservan los píxeles decodificados y el alfa del original según la verificación de conversión del principal. Las variantes reducidas son para descarga responsive, sin recortar ni rediseñar.
+
+| Original del propietario | Recurso web completo | Dimensiones | Bytes WebP | Variantes responsive |
+| --- | --- | --- | ---: | --- |
+| GraficoDeFunciones.png | assets/images/hma/feature-graphic.webp | 1024 × 500 | 854874 | feature-graphic-640.webp: 379328 bytes |
+| LogoApp512x512.png | assets/images/hma/app-icon.webp | 512 × 512 | 404124 | app-icon-128.webp: 37212 bytes; app-icon-256.webp: 122268 bytes |
+| LogoFondoTransparente.png | assets/images/hma/logo-transparent.webp | 1448 × 1086, alfa real | 1416768 | logo-transparent-480.webp: 221230 bytes; logo-transparent-960.webp: 724624 bytes |
+
+Uso: gráfico de funciones oficial en la portada de la página dedicada HMA y en la tarjeta HMA del inicio; icono oficial en la tarjeta del juego dentro del Centro de ayuda; logo transparente en la cabecera de la ayuda HMA. `object-fit: contain` conserva los logos completos, se desactiva el zoom de hover que pudiera recortarlos y se usan `srcset`/`sizes` para no descargar por defecto el logo completo de 1,4 MB en móviles. El logo transparente es decorativo junto al encabezado accesible con el nombre del juego; no duplica el anuncio para lectores de pantalla.
+
+Se añaden metadatos Open Graph con el gráfico oficial a la página HMA y las rutas de ayuda. El recurso promocional generado anterior queda en disco como archivo, pero ya no ocupa esas portadas. Las capturas reales del menú/gameplay, el atlas de gemas, los sprites de poderes y la práctica interactiva permanecen intactos. El branding del estudio TropicLab Games no se sustituye por el del juego.
+
+Validaciones locales: generador de las tres páginas de ayuda; pruebas de contenido, rutas bilingües, búsqueda/drafts y reutilización para otro juego; sintaxis JS; recursos presentes y dimensiones; diff check. Revisión visual final y publicación pública pendientes de la validación del principal y autorización correspondiente.
+
+
+## Autorización Centro de Ayuda y recursos oficiales — 2 de diciembre de 2026
+
+El propietario revisó el sitio local y autorizó expresamente su publicación. Incluye el centro ES/EN, la guía textual de privacidad de ranking (con capturas reales pendientes claramente indicadas), navegación de soporte y los tres recursos oficiales optimizados. La guía visual completa no se declara certificada. Publicar por commit/push a master y verificar Cloudflare Pages, rutas HTTPS, módulos, recursos e idiomas. No autoriza publicar Android ni alterar backend.
