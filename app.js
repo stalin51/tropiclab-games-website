@@ -11,7 +11,7 @@ const SITE_CONFIG = Object.freeze({
   },
   storeLinks: {
     appleAppStore: '',
-    googlePlay: '',
+    googlePlay: 'https://play.google.com/store/apps/details?id=com.tropiclabgames.hurrymatcharena',
     steam: '',
   },
 });
